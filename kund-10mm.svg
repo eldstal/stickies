@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="40mm"
+   height="10mm"
+   viewBox="0 0 40 10"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="kund-10mm.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#878787"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="4.1036181"
+     inkscape:cx="77.979966"
+     inkscape:cy="1.0965933"
+     inkscape:window-width="1916"
+     inkscape:window-height="1154"
+     inkscape:window-x="0"
+     inkscape:window-y="20"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g8"
+     showgrid="false"
+     showguides="false">
+    <sodipodi:guide
+       position="6.5040685,6.6538446"
+       orientation="0,-1"
+       id="guide2"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="16.05746,4.6296399"
+       orientation="1,0"
+       id="guide3"
+       inkscape:locked="false" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1">
+    <pattern
+       inkscape:collect="always"
+       xlink:href="#Strips1_1"
+       preserveAspectRatio="xMidYMid"
+       id="pattern5"
+       patternTransform="matrix(0.77781746,0.77781746,-0.77781746,0.77781746,0,0)"
+       x="0.60000002"
+       y="0" />
+    <pattern
+       inkscape:collect="always"
+       patternUnits="userSpaceOnUse"
+       width="2"
+       height="10"
+       patternTransform="translate(0,0) scale(2,2)"
+       preserveAspectRatio="xMidYMid"
+       id="Strips1_1"
+       style="fill:#ff8b01"
+       inkscape:stockid="Stripes 01 (1:1)"
+       inkscape:isstock="true"
+       inkscape:label="Stripes 01 (1:1)">
+      <rect
+         style="stroke:none"
+         x="0"
+         y="-0.5"
+         width="1"
+         height="11"
+         id="rect134" />
+    </pattern>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:#000000;stroke:none;stroke-width:1;paint-order:markers fill stroke"
+       id="rect10"
+       width="40"
+       height="10"
+       x="0"
+       y="8.8817842e-16"
+       inkscape:label="Ränderbg"
+       ry="1"
+       rx="1" />
+    <rect
+       style="fill:url(#pattern5);stroke:#000000;stroke-width:1;stroke-dasharray:none;stroke-opacity:1;paint-order:markers fill stroke"
+       id="rect1"
+       width="39"
+       height="9"
+       x="0.5"
+       y="0.5"
+       inkscape:label="Ränder"
+       rx="1"
+       ry="1" />
+    <rect
+       style="fill:#ff8b01;fill-opacity:1;stroke:none;stroke-width:0.15;paint-order:markers fill stroke"
+       id="rect2"
+       width="36"
+       height="6"
+       x="2"
+       y="2"
+       inkscape:label="text-bg"
+       rx="0.5"
+       ry="0.5" />
+    <g
+       id="g7"
+       transform="translate(-0.11165027,11.053376)">
+      <text
+         xml:space="preserve"
+         style="font-weight:bold;font-size:5.82083px;line-height:1.25;font-family:'Courier New';-inkscape-font-specification:'Courier New Bold';fill:#ffffff;stroke:#000000;stroke-width:0.15;stroke-dasharray:none"
+         x="4.3251486"
+         y="7.1270628"
+         id="text1"><tspan
+           sodipodi:role="line"
+           id="tspan1"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.82083px;font-family:'SquareType B';-inkscape-font-specification:'SquareType B';fill:#ffffff;stroke:#000000;stroke-width:0.15;stroke-dasharray:none"
+           x="4.3251486"
+           y="7.1270628">TILLHoR KUND</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-weight:bold;font-size:5.82083px;line-height:1.25;font-family:'Courier New';-inkscape-font-specification:'Courier New Bold';stroke-width:0.264583"
+         x="41.607944"
+         y="6.568162"
+         id="text2"><tspan
+           sodipodi:role="line"
+           id="tspan2"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.82083px;font-family:'SquareType B';-inkscape-font-specification:'SquareType B';stroke-width:0.264583"
+           x="41.607944"
+           y="6.568162">SquareType B</tspan></text>
+    </g>
+    <g
+       id="g8"
+       transform="translate(0.33495076,-20.599852)"
+       style="fill:#000000">
+      <path
+         style="font-size:5.29167px;line-height:1.25;font-family:TratexSvart;-inkscape-font-specification:TratexSvart;stroke-width:0.2"
+         d="m 4.2266122,24.236609 v 3.460752 H 3.4540284 V 24.236609 H 2.5068195 v -0.772584 h 2.6670016 v 0.772584 z m 2.5029573,0.381 H 5.9569857 v 3.079752 H 6.7295695 Z M 5.856444,23.823859 q 0,-0.201084 0.1428751,-0.343959 0.142875,-0.142875 0.3439585,-0.142875 0.2010835,0 0.3439585,0.142875 0.1428751,0.142875 0.1428751,0.343959 v 0 q 0,0.201083 -0.1428751,0.343958 -0.142875,0.137584 -0.3439585,0.137584 -0.2010835,0 -0.3439585,-0.142875 Q 5.856444,24.01965 5.856444,23.823859 Z m 1.8679575,3.873502 H 8.4969853 V 23.464025 H 7.7244015 Z m 1.7674155,0 h 0.772584 V 23.464025 H 9.491817 Z m 2.54,-1.894418 v 1.894418 h -0.772584 v -4.233336 h 0.772584 v 1.270001 q 0.275167,-0.169334 0.597958,-0.169334 0.465667,0 0.799043,0.328084 0.333375,0.322792 0.343958,0.788459 v 0 2.016126 h -0.767292 v -1.894418 q 0,-0.195792 -0.148167,-0.333375 -0.142875,-0.137583 -0.338667,-0.137583 -0.201083,0 -0.343958,0.137583 -0.137584,0.137583 -0.142875,0.333375 z m 5.027084,-1.534584 q 0.1905,0 0.322791,-0.132292 0.137584,-0.137583 0.137584,-0.328083 0,-0.1905 -0.137584,-0.322792 -0.132291,-0.137584 -0.322791,-0.137584 -0.190501,0 -0.322792,0.137584 -0.132292,0.132292 -0.132292,0.322792 0,0.1905 0.132292,0.328083 0.132291,0.132292 0.322792,0.132292 z m -1.783293,0 q 0.1905,0 0.322792,-0.132292 0.137583,-0.137583 0.137583,-0.328083 0,-0.1905 -0.137583,-0.322792 -0.132292,-0.137584 -0.322792,-0.137584 -0.1905,0 -0.328084,0.137584 -0.132291,0.132292 -0.132291,0.322792 0,0.1905 0.132291,0.328083 0.137584,0.132292 0.328084,0.132292 z m 2.354793,1.375834 q -0.179917,-0.582084 -0.719667,-0.894292 -0.338667,-0.195792 -0.714376,-0.195792 h -0.05821 q -0.481542,0 -0.883709,0.312209 -0.402167,0.306916 -0.550334,0.777875 -0.04763,0.227542 -0.04763,0.455084 0,0.306917 0.07408,0.560917 0.132292,0.470958 0.529167,0.783167 0.396875,0.306917 0.878417,0.306917 0.05821,0 0.02646,0 -0.02646,0 0.03175,0 0.481542,0 0.878418,-0.306917 0.396875,-0.312209 0.529167,-0.783167 0.07408,-0.254 0.07408,-0.560917 0,-0.227542 -0.04763,-0.455084 z m -0.767292,0.820209 q -0.09525,0.254 -0.34925,0.418042 -0.153459,0.100542 -0.328084,0.100542 h -0.03704 q -0.174625,0 -0.328083,-0.100542 -0.254,-0.164042 -0.34925,-0.418042 -0.04763,-0.137583 -0.04763,-0.312209 0,-0.174625 0.04763,-0.312208 0.09525,-0.259292 0.34925,-0.418042 0.15875,-0.100542 0.328083,-0.100542 0.01058,0 0.01588,0 0.01058,0 0.02117,0 0.174625,0 0.328084,0.100542 0.254,0.15875 0.34925,0.418042 0.04763,0.137583 0.04763,0.312208 0,0.174626 -0.04763,0.312209 z m 1.534585,1.232959 h 0.767292 v -1.545168 q 0.0635,-0.4445 0.449792,-0.672042 v 0 q 0.195791,-0.121708 0.428625,-0.121708 h 0.04763 q 0.127,0 0.248708,0.04763 v 0 -0.799042 q -0.153458,-0.02646 -0.301625,-0.02646 -0.470958,0 -0.873125,0.254001 v 0 -0.227542 h -0.767292 z m 5.402794,-2.587627 1.322918,-1.645709 h 0.989542 l -1.344084,1.666876 1.397001,2.56646 h -0.883709 l -1.037167,-1.915584 -0.444501,0.555625 v 1.359959 h -0.772583 v -4.233336 h 0.772583 z m 4.016375,-0.486833 h -0.772584 v 2.026709 q 0,0.455084 0.328084,0.777876 0.333375,0.322792 0.79375,0.322792 0.338667,0 0.624417,-0.1905 v 0 0.148166 h 0.772584 V 24.622901 H 28.79053 v 1.867959 q 0,0.201084 -0.142875,0.343959 -0.142875,0.137583 -0.343959,0.137583 -0.201083,0 -0.343958,-0.137583 -0.142875,-0.142875 -0.142875,-0.343959 v 0 z m 2.688165,3.07446 h 0.772583 v -1.867959 q 0,-0.201084 0.142876,-0.343959 0.142875,-0.142875 0.343958,-0.142875 0.201084,0 0.343959,0.142875 0.142875,0.142875 0.142875,0.343959 v 0 1.867959 h 0.772584 V 25.66536 q 0,-0.455084 -0.333376,-0.772584 -0.328083,-0.322792 -0.788458,-0.322792 -0.338667,0 -0.624418,0.1905 v 0 -0.153458 h -0.772583 z m 5.545664,-1.195917 q -0.111125,0.402167 -0.518583,0.497417 v 0 q -0.05821,0.01058 -0.116417,0.01058 -0.185208,0 -0.328084,-0.111125 v 0 q -0.275166,-0.22225 -0.322791,-0.5715 v 0 q -0.01588,-0.08996 -0.01588,-0.174626 0,-0.07937 0.01588,-0.174625 v 0 q 0.04762,-0.343958 0.322791,-0.566208 v 0 q 0.142876,-0.116417 0.328084,-0.116417 0.05821,0 0.116417,0.01588 v 0 q 0.407458,0.08996 0.518583,0.497417 v 0 z m 0.772584,-3.026836 h -0.772584 v 1.365251 q -0.216958,-0.174625 -0.492125,-0.22225 v 0 q -0.137583,-0.03175 -0.275167,-0.03175 -0.227542,0 -0.4445,0.07938 v 0 q -0.508,0.22225 -0.746125,0.719667 v 0 q -0.142876,0.375709 -0.142876,0.783167 0,0.402167 0.142876,0.777876 v 0 q 0.264583,0.576792 0.867833,0.767292 v 0 q 0.148167,0.03704 0.301626,0.03704 0.148166,0 0.296333,-0.03704 v 0 q 0.269875,-0.05292 0.492125,-0.22225 v 0 0.201083 h 0.772584 z"
+         id="text3"
+         aria-label="Tillhör Kund" />
+      <text
+         xml:space="preserve"
+         style="font-weight:bold;font-size:5.29167px;line-height:1.25;font-family:'Courier New';-inkscape-font-specification:'Courier New Bold';fill:#000000;stroke-width:0.264583"
+         x="40.989094"
+         y="27.148617"
+         id="text4"><tspan
+           sodipodi:role="line"
+           id="tspan4"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.29167px;font-family:TratexSvart;-inkscape-font-specification:TratexSvart;fill:#000000;stroke-width:0.264583"
+           x="40.989094"
+           y="27.148617">TratexSvart</tspan></text>
+    </g>
+    <g
+       id="g9"
+       transform="translate(-0.33252104,-10.170339)"
+       style="fill:#000000;fill-opacity:1">
+      <text
+         xml:space="preserve"
+         style="font-weight:bold;font-size:5.82083px;line-height:1.25;font-family:'Courier New';-inkscape-font-specification:'Courier New Bold';fill:#000000;fill-opacity:1;stroke-width:0.264583"
+         x="3.8489368"
+         y="7.9273233"
+         id="text5"><tspan
+           sodipodi:role="line"
+           id="tspan5"
+           style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:5.82083px;font-family:Rubik;-inkscape-font-specification:'Rubik Medium';fill:#000000;fill-opacity:1;stroke-width:0.264583"
+           x="3.8489368"
+           y="7.9273233">Tillhör Kund</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-weight:bold;font-size:5.82083px;line-height:1.25;font-family:'Courier New';-inkscape-font-specification:'Courier New Bold';fill:#000000;fill-opacity:1;stroke-width:0.264583"
+         x="42.077427"
+         y="7.7532668"
+         id="text6"><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;font-size:5.82083px;font-family:Rubik;-inkscape-font-specification:'Rubik Medium';fill:#000000;fill-opacity:1;stroke-width:0.264583"
+           x="42.077427"
+           y="7.7532668"
+           id="tspan7">Rubik Medium</tspan></text>
+    </g>
+    <g
+       id="g3"
+       style="fill:#ffffff"
+       transform="translate(0,-21.017731)">
+      <text
+         xml:space="preserve"
+         style="font-weight:bold;font-size:5.29167px;line-height:1.25;font-family:'Courier New';-inkscape-font-specification:'Courier New Bold';word-spacing:-1.65629px;fill:#ffffff;stroke-width:0.264583"
+         x="3.8630545"
+         y="7.3151088"
+         id="text8"><tspan
+           sodipodi:role="line"
+           id="tspan8"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.29167px;font-family:'RNS  SERIAL';-inkscape-font-specification:'RNS  SERIAL';word-spacing:-1.65629px;fill:#ffffff;stroke-width:0.264583"
+           x="3.8630545"
+           y="7.3151088">tillhor kund</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-weight:bold;font-size:5.82083px;line-height:1.25;font-family:'Courier New';-inkscape-font-specification:'Courier New Bold';word-spacing:-1.42081px;fill:#ffffff;stroke-width:0.264583"
+         x="43.321796"
+         y="8.1330833"
+         id="text7"><tspan
+           sodipodi:role="line"
+           id="tspan6"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.82083px;font-family:'RNS  SERIAL';-inkscape-font-specification:'RNS  SERIAL';word-spacing:-1.42081px;fill:#ffffff;stroke-width:0.264583"
+           x="43.321796"
+           y="8.1330833">RNS Serial</tspan></text>
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.15;paint-order:markers fill stroke"
+         id="rect6"
+         width="0.7065748"
+         height="0.72652298"
+         x="15.704173"
+         y="2.6196322" />
+      <rect
+         style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.15;paint-order:markers fill stroke"
+         id="rect7"
+         width="0.7065748"
+         height="0.72652298"
+         x="17.144993"
+         y="2.6196322" />
+    </g>
+    <rect
+       style="fill:#ff8b01;fill-opacity:1;stroke:none;stroke-width:0.15;paint-order:markers fill stroke"
+       id="rect3"
+       width="7.4426961"
+       height="5.9877329"
+       x="-17.574717"
+       y="-2.5326085"
+       rx="0.5"
+       ry="0.5"
+       transform="translate(-0.33252103,-0.82499869)" />
+    <rect
+       style="fill:#c1a23d;fill-opacity:1;stroke:none;stroke-width:0.15;paint-order:markers fill stroke"
+       id="rect4"
+       width="7.4426961"
+       height="5.9877329"
+       x="-17.406836"
+       y="6.1412101"
+       rx="0.5"
+       ry="0.5"
+       transform="translate(-0.33252103,-0.82499869)" />
+  </g>
+</svg>
